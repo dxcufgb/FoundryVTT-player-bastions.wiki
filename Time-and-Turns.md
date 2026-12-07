@@ -17,7 +17,9 @@ The module wraps the system's Bastion turn: the GM's dnd5e **Bastion Turn** butt
 A turn:
 - moves projects on (with the game clock) and starts queued ones as crews come free;
 - turns finished rooms into dnd5e basic facility items on the owners' sheets and runs the system's facility orders;
-- pays income and upkeep, and counts neglect while the owners are away without orders;
+- lets trade routes pay (or lapse, or be raided) and a settlement ask for a new one: see [Trade Routes](Trade-Routes);
+- takes untaken quest offers off the board and, with **Roll for quests every turn**, rolls the board again: see [Quest Board](Quest-Board);
+- pays income and upkeep, buys food with the treasury when the stores run dry (and lets people leave if it can't): see [Industries, Food and Sites](Industries-Food-and-Sites#food); counts neglect while the owners are away without orders;
 - rolls a Bastion event: all 11 DMG Bastion events, with decision buttons in the chat card;
-- brings merchants and visitors;
+- brings merchants, who pay market fees into the treasury, and visitors;
 - ends with a summary card in the chat.
