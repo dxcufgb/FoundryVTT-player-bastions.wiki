@@ -32,5 +32,12 @@ Each of these, and the catalog in use, downloads as a JSON file, and each box ha
 | `cancelRefundPct` | 50 | share of the spent gold given back on cancelling |
 | `guardUpkeep`, `servantUpkeep` | 7, 1 | upkeep a turn |
 | `dividendPct` | 25 | share of a turn's profit paid out to the party as a dividend |
+| `workerWage` | 1 | GP a turn each worker is paid (industries) |
+| `gemsMult` | 1.25 | how much more a Mine pays with gems |
+| `surplusSaleMult` | 2 | income multiplier while a Quarry or Lumber Camp sells its surplus |
+| `merchantVisitGold`, `merchantMarketMult` | 10 / 30 / 75 / 150, 1 / 2 / 4 | market fees a visiting merchant pays by tier, and the multiplier by market (Square, Hall, Town) |
+| `questSlots`, `questOddsSmall`, `questOddsFull`, `questOddsPerLevel` | 9, 0.07, 0.68, 0.02 | places on the quest board, and the chance each gets a quest (small to fully built Bastion, plus a little per guild level above the first) |
+| `questOfferTurns`, `questDifficulty`, `questGold`, `questGoldTier`, `questItemChance`, `questItemRarity`, `questMiles`, `questMaxMiles` | | how long offers stay, difficulty rolls, gold and its tiers by party level, item chances and rarities, and the distance of wild quests: see [Quest Board](Quest-Board) |
+| `tradeMaxMiles`, `tradeRequestTurns` | 150, 3 | how far a settlement can be and still ask for a route, and how many turns an offer waits: see [Trade Routes](Trade-Routes) |
 
 Download the default rules for every other key.
