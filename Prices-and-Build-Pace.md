@@ -4,11 +4,11 @@
 
 The **Prices** setting picks how much building costs. **Fair** (the default) takes a little off the book's prices, more off the dearest works; **Thrifty** takes more off; **DMG** keeps the book's. Small jobs keep their price. The setting also sets what a building crew costs to hire and its upkeep a turn.
 
-| Base price (DMG) | 50 | 250 | 500 (Cramped room) | 1,000 (Roomy) | 3,000 (Vast) | 7,500 | Crew: hire / upkeep a turn | Every building once |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DMG | 50 | 250 | 500 | 1,000 | 3,000 | 7,500 | 50 / 10 | about 340,000 |
-| **Fair** (default) | 49 | 230 | 440 | 850 | 2,410 | 5,760 | 40 / 8 | about 266,000 |
-| Thrifty | 50 | 215 | 405 | 750 | 2,020 | 4,610 | 25 / 5 | about 217,000 |
+| Base price (DMG) | 50 | 250 | 500 (Cramped room) | 1,000 (Roomy) | 3,000 (Vast) | 7,500 | Crew: hire / upkeep a turn |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DMG | 50 | 250 | 500 | 1,000 | 3,000 | 7,500 | 50 / 10 |
+| **Fair** (default) | 49 | 230 | 440 | 850 | 2,410 | 5,760 | 40 / 8 |
+| Thrifty | 50 | 215 | 405 | 750 | 2,020 | 4,610 | 25 / 5 |
 
 A base price is per room, per square of wall or per mile of road, before terrain, hauling, the region's danger, rush and the other factors. Planned projects are re-priced when the setting changes; ones under way keep their price, and gold paid beyond a new, lower price goes into the treasury.
 
