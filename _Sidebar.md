@@ -10,6 +10,11 @@
 - [Time and Turns](Time-and-Turns)
 - [Dispatches and Sieges](Dispatches-and-Sieges)
 - [Prices and Build Pace](Prices-and-Build-Pace)
+- [Facilities and the Codex](Facilities-and-the-Codex)
+- [Industries, Food and Sites](Industries-Food-and-Sites)
+- [Trade Routes](Trade-Routes)
+- [Quest Board](Quest-Board)
+- [Bastion Effects](Bastion-Effects)
 - [Settings](Settings)
 - [House Rules and Catalog](House-Rules-and-Catalog)
 
