@@ -8,6 +8,6 @@ No text from the Dungeon Master's Guide is included. Facility items and the Bast
 
 ## Art
 
-The terrain and site pictures, the battle map's tileable textures and its top-down props were made for this module with ElevenLabs (GPT Image). Anything without art is drawn by the module's own code.
+The terrain and site pictures, the settlement icons, the battle map's tileable textures and its top-down props, and the paintings and icons of the Bastion Codex were made for this module with ElevenLabs (GPT Image). Anything without art is drawn by the module's own code.
 
 Everything is free to use, change and share.
