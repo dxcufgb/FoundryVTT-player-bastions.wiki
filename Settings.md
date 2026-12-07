@@ -12,6 +12,8 @@ All settings are world settings, changed by the GM in **Configure Settings → M
 | **Bastion clock** | Automatic | Automatic (long rests unless a calendar module is active), Game clock (days) or Long rests. See [Time and Turns](Time-and-Turns). |
 | **When time passes** | Ask the GM | Nothing, Ask the GM, or Run the turn, when in-game time passes a Bastion turn. |
 | **Also on the system's Bastion Turn button** | on | The dnd5e Bastion Turn button runs this module's part of the turn too. |
+| **Roll for quests every turn** | off | An Adventurers' Guild's board is rolled again at the end of every Bastion turn (offers nobody took are replaced). Off: the GM rolls with the button on the Quest Board tab. See [Quest Board](Quest-Board). |
+| **Place list** | Faerûn | Offers 175 places of Faerûn as settlements to trade with and send quests to. A place counts as marked when a map note with its name stands on a scene; the GM is asked to mark one when it is used and isn't. **Off** hides the list. See [Trade Routes](Trade-Routes#the-place-list). |
 
 ## Menus
 
