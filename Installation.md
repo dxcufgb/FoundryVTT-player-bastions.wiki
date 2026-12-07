@@ -11,7 +11,8 @@ Then enable **Dxcufgb's Player Bastions** in your world.
 ## Requirements
 
 - Foundry VTT v13
-- The dnd5e system, 5.2.5 or later. The module builds on the system's own Bastion (facility items and Bastion turns) and works with the system's Bastion rules turned on or off (System Settings → Bastions). With them off, the sheets' Bastion tab and the system's turn button stay hidden, and the GM gets a notice.
+- The dnd5e system, 5.2.5 or later. The module builds on the system's own Bastion (facility items and Bastion turns) and works with the system's Bastion rules turned on or off (System Settings → Bastions). With them off, the Bastion's owners still get the Bastion tab on their character sheet, the system's own Bastion turn button stays off (the module runs the turns), and the GMs get one whispered chat card (once per world) saying so, with **Turn on** (the system's rules on, its own turn button still off) and **Keep off**.
+- Optional: [Dxcufgb's Quest Log](https://github.com/dxcufgb/FoundryVTT-quest-log/wiki): accepting a trade route and taking a guild quest add quests to it.
 - Optional: [Quench](https://github.com/Ethaks/FVTT-Quench), to run the module's self-tests inside Foundry (Module Settings → Self-test).
 - Optional: a calendar module (Simple Calendar, Calendaria, Seasons & Stars, Simple Timekeeping and the like). Without one, the Bastion counts long rests instead of days: see [Time and Turns](Time-and-Turns).
 
@@ -21,4 +22,4 @@ Foundry offers updates from the manifest URL like any module. Planned projects a
 
 ## Next
 
-As GM, open the **Bastions** group in the scene controls (the rook, after Journal Notes) and click **Found a Bastion**: see [Founding a Bastion](Founding-a-Bastion).
+As GM, open the **Bastions** group in the scene controls (the rook, after Journal Notes) and click **Found a Bastion**: see [Founding a Bastion](Founding-a-Bastion). Players find their Bastion in the **Bastion** tab of their character sheet.
