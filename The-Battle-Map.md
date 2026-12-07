@@ -16,6 +16,8 @@ The **Battle map ground** picked in the founding (or edit) wizard paints the gro
 
 ## Keeping it up to date
 
-Buildings keep their place when more are built or the grounds are extended; the walls move out with the grounds. Once the map exists it is redrawn whenever a project finishes (on a turn, a long rest, **Finish now** or **Finish all**), and breaches show in the wall during a siege. The image is saved in `worlds/<world>/bastions/`.
+Buildings keep their place when more are built or the grounds are extended; the walls move out with the grounds. Once the map exists it is redrawn whenever a project finishes (on a turn, a long rest, **Finish now** or **Finish all**), and breaches show in the wall during a siege. The image is saved in `worlds/<world>/bastions/`, and the scene goes in a scene folder called **Bastions**.
+
+A new Bastion map starts with **global illumination** on, so it is lit without switching it on by hand. Redrawing a map keeps the scene's own setting; for a map made earlier, turn it on in the scene's Lighting settings.
 
 Art: tileable textures and top-down props made with ElevenLabs; anything without art is drawn with a plain stand-in.
